@@ -1,7 +1,5 @@
 # WordPress Calendar Date Picker
 
-[![Beerpay](https://beerpay.io/thefrosty/wp-calendar-date-picker/badge.svg?style=flat)](https://beerpay.io/thefrosty/wp-calendar-date-picker)
-
 Show the jQuery UI datepicker on an input box next to the 'edit date' for exact date and time selection.
 
 ### Requirements
